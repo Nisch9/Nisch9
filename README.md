@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,30:1a1a2e,60:16213e,100:0f3460&height=220&section=header&text=Nischith%20Adavala&fontSize=60&fontColor=ffffff&stroke=00d4ff&strokeWidth=2&fontAlignY=45&desc=Full%20Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Back-end&descAlignY=68&descSize=18&fontAlign=50&descAlign=50&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,30:1a1a2e,60:16213e,100:0f3460&height=220&section=header&text=Nischith%20Adavala&fontSize=60&fontColor=ffffff&stroke=00d4ff&strokeWidth=2&fontAlignY=45&desc=Software%20Engineer%20%E2%80%A2%20AI%20%2F%20Agentic%20Systems%20%E2%80%A2%20Data%20Science&descAlignY=68&descSize=18&fontAlign=50&descAlign=50&animation=fadeIn" width="100%"/>
 
 <br/>
 
@@ -19,14 +19,24 @@
 
 ```python
 class Nischith:
-    role     = "Full Stack Developer"
-    focus    = ["Generative AI", "Distributed Systems", "Back-end", "System Design"]
-    stack    = "MERN · Django · Flask · AWS · Docker · Kubernetes · TensorFlow"
-    now      = "Building intelligent systems that scale 🚀"
-    blog     = "medium.com/@nischithadavala  |  daily.dev/nischithadavala"
+    role   = "Software & AI Engineer"
+    focus  = ["Agentic AI", "LLM Pipelines", "ML & Data Science", "Cloud-Native Backends"]
+    stack  = "Python · TypeScript · LangGraph · Bedrock · FastAPI · React · AWS · Azure · Kubernetes"
+    now    = "Building AI agents and LLM systems that hold up in production 🚀"
+    ask_me = ["agent orchestration", "RAG", "ML fairness metrics", "GitOps on Kubernetes"]
+    blog   = "medium.com/@nischithadavala  |  daily.dev/nischithadavala"
 ```
 
 </div>
+
+---
+
+## 🧭 What I Build
+
+- 🤖 **Agentic AI**: LangGraph agents with planning, human approval gates, MCP tool calling and replayable, checkpointed state
+- 📄 **LLM pipelines**: document-to-knowledge pipelines with chunking, change detection and outputs grounded in the source
+- 📊 **ML & data science**: fairness metrics, model evaluation, and deep learning for audio, vision and medical data
+- ☁️ **Production backends**: FastAPI, Flask and Node.js services with OAuth, RBAC, CI/CD and GitOps on Kubernetes
 
 ---
 
@@ -37,64 +47,71 @@ class Nischith:
 ### 🗣️ Languages
 
 <p align="center">
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://golang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="55" height="55"/></a>
+  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://golang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="50" height="50"/></a>
 </p>
 
-### 🎨 Frontend
+### 🧠 AI, LLMs & Agents
 
 <p align="center">
-  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://redux.js.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://tailwindcss.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://d3js.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.chartjs.org" target="_blank"><img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://getbootstrap.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.figma.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="55" height="55"/></a>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logoColor=white" alt="Amazon Bedrock"/>
+  <img src="https://img.shields.io/badge/Bedrock%20AgentCore-232F3E?style=for-the-badge&logoColor=white" alt="Bedrock AgentCore"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logoColor=white" alt="MCP"/>
+  <img src="https://img.shields.io/badge/RAG-4B32C3?style=for-the-badge&logoColor=white" alt="RAG"/>
+  <img src="https://img.shields.io/badge/SageMaker%20Clarify-232F3E?style=for-the-badge&logoColor=white" alt="SageMaker Clarify"/>
+</p>
+
+### 📊 ML & Data Science
+
+<p align="center">
+  <a href="https://pytorch.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://www.tensorflow.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://scikit-learn.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://pandas.pydata.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://numpy.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://opencv.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="opencv" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://jupyter.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="jupyter" width="50" height="50"/></a>
 </p>
 
 ### 🛠️ Backend & Databases
 
 <p align="center">
-  <a href="https://nodejs.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.djangoproject.com/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://expressjs.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.oracle.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.sqlite.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank"><img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://postman.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="55" height="55"/></a>
+  <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="flask" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://nodejs.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://expressjs.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://www.postgresql.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://supabase.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="supabase" width="50" height="50"/></a>
 </p>
 
-### ☁️ Cloud, DevOps & Tools
+### 🎨 Frontend
 
 <p align="center">
-  <a href="https://aws.amazon.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://kubernetes.io" target="_blank"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.jenkins.io" target="_blank"><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://hadoop.apache.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.elastic.co" target="_blank"><img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="55" height="55"/></a>
+  <a href="https://react.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://nextjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://tailwindcss.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" width="50" height="50"/></a>
 </p>
 
-### 🤖 AI / ML & Data Science
+### ☁️ Cloud & DevOps
 
 <p align="center">
-  <a href="https://www.tensorflow.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://pytorch.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://opencv.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://pandas.pydata.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://seaborn.pydata.org/" target="_blank"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="55" height="55"/></a>&nbsp;&nbsp;
-  <a href="https://www.mathworks.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="55" height="55"/></a>
+  <a href="https://aws.amazon.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="aws" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://azure.microsoft.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="azure" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://kubernetes.io" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="kubernetes" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://argo-cd.readthedocs.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/argocd/argocd-original.svg" alt="argocd" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://github.com/features/actions" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="github actions" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="50" height="50"/></a>&nbsp;&nbsp;
+  <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="50" height="50"/></a>
 </p>
 
 </div>
@@ -105,16 +122,26 @@ class Nischith:
 
 <div align="center">
 
-| Icon | Project | What it does | Stack |
+| | Project | What it does | Stack |
 |:---:|---|---|---|
-| 🤖 | **[AI PDF Chatbot & Agent](https://github.com/Nisch9/ai-pdf-chatbot-and-agent)** | Upload PDFs and chat with them using RAG, LangGraph orchestration, streaming responses & multi-session support | Next.js · LangChain · LangGraph · Supabase · Groq · TypeScript |
-| 🧠 | **[AI Body Language Detector](https://github.com/Nisch9/AI_Body_Language_Detector)** | Real-time pose-based body language classification | Python · OpenCV · MediaPipe |
-| 🎙️ | **[Speech Emotion Recognition](https://github.com/Nisch9/Speech-Emotion-Recognition)** | Deep learning model detecting emotions from audio | TensorFlow · Librosa |
-| 🏷️ | **[Auto Image Annotations](https://github.com/Nisch9/Auto-Image-Annotations)** | Automated ML dataset labelling pipeline | JavaScript |
-| 🔥 | **[Calories Burnt Prediction](https://github.com/Nisch9/Calories_Burnt_Prediction)** | Biometric-based calorie burn estimator | Python · scikit-learn |
-| ⛓️ | **[Blockchain EHR System](https://github.com/Nisch9/Blockchain-for-Secure-EHRs-Sharing-of-Mobile-Cloud-Based-E-Health-Systems)** | Decentralized secure health record sharing | Solidity · SCSS |
+| 🤖 | **[AI PDF Chatbot & Agent](https://github.com/Nisch9/ai-pdf-chatbot-and-agent)** | RAG assistant that chunks PDFs, embeds them into a vector store and streams grounded answers, with LangGraph orchestration and multi-session chat | Next.js · TypeScript · LangChain · LangGraph · Supabase · Groq · SSE |
+| 🎙️ | **[Speech Emotion Recognition](https://github.com/Nisch9/Speech-Emotion-Recognition)** | CNN + LSTM model classifying emotion from MFCC, Chroma and Mel-spectrogram audio features | Python · TensorFlow · librosa |
+| 🧠 | **[AI Body Language Detector](https://github.com/Nisch9/AI_Body_Language_Detector)** | Real-time body-language classification from pose landmarks | Python · OpenCV · MediaPipe |
+| 🔬 | **[Melanoma Detection](https://github.com/Nisch9/Melanoma-Detection)** | Deep learning classifier for detecting melanoma in skin-lesion images | Python · Deep Learning · Jupyter |
+| 👄 | **[Lip Reading](https://github.com/Nisch9/Lip_Reading)** | Deep learning model that predicts spoken words from video of lip movement | Python · Deep Learning · Jupyter |
+| 🏷️ | **[Auto Image Annotations](https://github.com/Nisch9/Auto-Image-Annotations)** | Tool that automates image labelling for ML training datasets | JavaScript |
 
 </div>
+
+---
+
+## 🏅 Certifications
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20AI%20Cloud%20Developer%20Associate-0078D4?style=for-the-badge" alt="Microsoft Certified: Azure AI Cloud Developer Associate"/>
+  <img src="https://img.shields.io/badge/Tulip-Certified%20App%20Builder-1A1A2E?style=for-the-badge" alt="Tulip Certified App Builder"/>
+  <img src="https://img.shields.io/badge/GeeksforGeeks-Competitive%20Programmer-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks Competitive Programmer"/>
+</p>
 
 ---
 
