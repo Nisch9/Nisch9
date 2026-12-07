@@ -149,9 +149,9 @@ class Nischith:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Nisch9&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&rank_icon=github&include_all_commits=true" height="170"/>
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="170"/>
 &nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nisch9&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="170"/>
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="170"/>
 
 <br/><br/>
 
